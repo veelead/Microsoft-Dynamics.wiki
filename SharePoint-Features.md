@@ -5,13 +5,14 @@ Check also: [social Project Management with SharePoint and Office 365](http://ve
 
 Thus, in the event that you also are searching for a capable solution to address your task the board concerns, enable us to disclose to you why SharePoint is actually what you are searching for.
 
-
+#SharePoint# 
 Wealth of highlights: Microsoft has stacked SharePoint with each believable venture the executives instrument a firm may requirement for various undertakings. The rundown incorporates an enthusiastic inquiry highlight to push clients to effectively and quickly find what they require. SharePoint likewise permits work gatherings to fabricate their very own inside sites inside the stage to stock and organize their documents and furthermore show important declarations. Moreover, it empowers firms to assemble information from databases and reports so as to get a 10,000 foot perspective of consistence and use insights. Furthermore, with SharePoint, archives, procedures, and information, are coordinated to manufacture no-code automation’s just as business contributions.
 
 Security: Organization firms by and large use gatherings to help adaptable security environment since permissions are actualized over the whole gathering rather than people in the gathering. This implies aligning permissions, the firm needs to roll out only one improvement to a gathering, rather than rehashing the procedure of each part in the gathering. Besides, SharePoint likewise offers the capacity to indicate security permissions from a site collection, to an individual site, to the most minimal piece of an individual record or thing.
 
 Outsider administrations integration: Microsoft Stream, coordinated with SharePoint, empowers organizations to easily connect and robotize administrations that are essential to their business operations. It gets without code integrations with horde outsider administrations, including Zendesk, Salesforce, Twitter, Facebook, Microsoft Elements, and OneDrive among others.
 
+[SharePoint Features](http://veelead.com/company/about-us/) 
 Easy reports: SharePoint empowers endeavor clients to assemble nitty gritty reports from content sources accessible inside the administration. This, thusly, makes it very simple for the organization to gather just as offer information. Thus, organizations in the business can utilize this solution to set up dashboards and scorecards, as well as make center point Exceed expectations tables that connect to information sources. Other than that, SharePoint is additionally equipped for demonstrating information outwardly by means of other Microsoft items like Power BI or outsider frameworks.
 
 Work the board: SharePoint engages organizations to proficiently manage errands in an office, venture, or even business attempt. In addition to that, corporate clients can likewise assemble personalized rundown sees together without-of-the-case work processes so as to both oversee personal errands and distribute obligations to partners inside their group or over the organization.
